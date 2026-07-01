@@ -1,0 +1,93 @@
+[
+  {
+    "timestamp": "2026-07-01T02:35:19.453797",
+    "customer_id": 1117,
+    "action": "send_winback_offer",
+    "detail": "Customer highly engaged historically but inactive recently \u2014 recommend a personalized discount + top category recs.",
+    "risk_level": "high",
+    "status": "PENDING_HUMAN_APPROVAL"
+  },
+  {
+    "timestamp": "2026-07-01T02:35:19.454825",
+    "customer_id": 1369,
+    "action": "recommend_popular_items",
+    "detail": "Default: recommend popular / trending items in favorite category.",
+    "risk_level": "low",
+    "status": "EXECUTED",
+    "recommendations": [
+      {
+        "product_id": 1235,
+        "product_name": "Cricket Bat - Model 1",
+        "avg_rating": 5.0
+      },
+      {
+        "product_id": 1219,
+        "product_name": "Yoga Mat - Model 3",
+        "avg_rating": 4.9
+      },
+      {
+        "product_id": 1240,
+        "product_name": "Cricket Bat - Model 6",
+        "avg_rating": 4.9
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T02:35:19.457898",
+    "customer_id": 423,
+    "action": "offer_loyalty_perks",
+    "detail": "High lifetime value \u2014 offer early access / loyalty perks rather than generic discounts.",
+    "risk_level": "medium",
+    "status": "EXECUTED",
+    "recommendations": [
+      {
+        "product_id": 1313,
+        "product_name": "Comics - Model 7",
+        "avg_rating": 5.0
+      },
+      {
+        "product_id": 1316,
+        "product_name": "Textbook - Model 1",
+        "avg_rating": 5.0
+      },
+      {
+        "product_id": 1283,
+        "product_name": "Self-Help - Model 4",
+        "avg_rating": 5.0
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-07-01T02:35:19.459951",
+    "customer_id": 414,
+    "action": "send_winback_offer",
+    "detail": "Customer highly engaged historically but inactive recently \u2014 recommend a personalized discount + top category recs.",
+    "risk_level": "high",
+    "status": "PENDING_HUMAN_APPROVAL"
+  },
+  {
+    "timestamp": "2026-07-01T02:35:19.460815",
+    "customer_id": 452,
+    "action": "recommend_popular_items",
+    "detail": "Default: recommend popular / trending items in favorite category.",
+    "risk_level": "low",
+    "status": "EXECUTED",
+    "recommendations": [
+      {
+        "product_id": 1070,
+        "product_name": "Jeans - Model 7",
+        "avg_rating": 5.0
+      },
+      {
+        "product_id": 1106,
+        "product_name": "Handbag - Model 7",
+        "avg_rating": 5.0
+      },
+      {
+        "product_id": 1079,
+        "product_name": "Sneakers - Model 7",
+        "avg_rating": 4.8
+      }
+    ]
+  }
+]

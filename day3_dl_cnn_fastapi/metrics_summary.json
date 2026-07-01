@@ -1,0 +1,12 @@
+{
+  "best_model": "SimpleCNN",
+  "val_accuracy": 1.0,
+  "classes": [
+    "Beauty",
+    "Electronics",
+    "Fashion",
+    "Grocery",
+    "Home",
+    "Sports"
+  ]
+}

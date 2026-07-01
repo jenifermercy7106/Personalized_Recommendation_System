@@ -1,0 +1,6 @@
+{
+  "tfidf_baseline": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0
+  }
+}

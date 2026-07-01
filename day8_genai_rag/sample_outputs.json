@@ -1,0 +1,52 @@
+{
+  "Do you have any highly rated home products?": {
+    "answer": "Based on our catalog: Sofa - Model 3 (Home > Sofa) by Brand_8, priced $10217.96, rated 3.1/5. Bedsheet - Model 8 (Home > Bedsheet) by Brand_17, priced $3026.53, rated 4.5/5. Blender - Model 2 (Home > Blender) by Brand_22, priced $4386.84, rated 3.7/5.",
+    "retrieved": [
+      {
+        "doc": "Sofa - Model 3 (Home > Sofa) by Brand_8, priced $10217.96, rated 3.1/5.",
+        "product_id": 1147,
+        "source": "product",
+        "score": 0.15414003424477266
+      },
+      {
+        "doc": "Bedsheet - Model 8 (Home > Bedsheet) by Brand_17, priced $3026.53, rated 4.5/5.",
+        "product_id": 1134,
+        "source": "product",
+        "score": 0.1436903892913746
+      },
+      {
+        "doc": "Blender - Model 2 (Home > Blender) by Brand_22, priced $4386.84, rated 3.7/5.",
+        "product_id": 1110,
+        "source": "product",
+        "score": 0.14336929350114996
+      }
+    ]
+  },
+  "What electronics do you sell under $2000?": {
+    "answer": "Based on our catalog: Review for product 1032: The gadget is okay, does what it's supposed to do. Review for product 1082: The item is okay, does what it's supposed to do. Review for product 1008: The item is okay, does what it's supposed to do.",
+    "retrieved": [
+      {
+        "doc": "Review for product 1032: The gadget is okay, does what it's supposed to do.",
+        "product_id": 1032,
+        "source": "review",
+        "score": 0.23034208673168963
+      },
+      {
+        "doc": "Review for product 1082: The item is okay, does what it's supposed to do.",
+        "product_id": 1082,
+        "source": "review",
+        "score": 0.2251736490416782
+      },
+      {
+        "doc": "Review for product 1008: The item is okay, does what it's supposed to do.",
+        "product_id": 1008,
+        "source": "review",
+        "score": 0.2251736490416782
+      }
+    ]
+  },
+  "Any negative reviews about blenders?": {
+    "answer": "I don't have information matching that question in the product catalog.",
+    "retrieved": []
+  }
+}

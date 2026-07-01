@@ -1,0 +1,30 @@
+# Core (Days 1-2, works fully offline)
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+streamlit
+xgboost
+lightgbm
+
+# Day 3 (CNN + FastAPI)
+torch
+torchvision
+fastapi
+uvicorn
+pillow
+
+# Day 5 (BERT fine-tuning) — requires internet for pretrained weights
+transformers
+datasets
+
+# Day 6 (SLM fine-tuning + quantization) — requires internet + GPU recommended
+peft
+accelerate
+bitsandbytes
+
+# Day 8 (production-grade RAG, optional — offline TF-IDF fallback needs nothing extra)
+sentence-transformers
+chromadb

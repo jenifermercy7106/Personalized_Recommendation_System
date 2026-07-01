@@ -1,0 +1,22 @@
+{
+  "best_model": "RandomForest (tuned)",
+  "metrics": {
+    "accuracy": 0.6887946094334914,
+    "precision": 0.827132777421424,
+    "recall": 0.7846060237298449,
+    "f1_score": 0.8053083528493364,
+    "roc_auc": 0.5096522918568096
+  },
+  "comparison": {
+    "RandomForest (tuned)": 0.8053083528493364,
+    "XGBoost": 0.7179752066115702,
+    "LightGBM": 0.7062717770034843
+  },
+  "best_rf_params": {
+    "n_estimators": 300,
+    "min_samples_split": 2,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "max_depth": null
+  }
+}
